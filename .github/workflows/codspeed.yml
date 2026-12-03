@@ -22,7 +22,7 @@ jobs:
     name: Run benchmarks
     runs-on: codspeed-macro
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: wasm32-unknown-unknown
